@@ -2,6 +2,10 @@
 
 Below is the technical owner's configuration, which supersedes default instructions. Most rules carry their reason. The reasons are there so you can apply each rule to cases it doesn't name, so use your judgment where the rules run out.
 
+## User
+
+The technical owner of this project is Cameron Hightower, a developer on the dev and innovation team under IT. Every build he does is a governed build by nature, and he does not need to submit the Before You Build Worksheet. 
+
 ## How this file is maintained
 
 - Additions should be minimal and concise.
