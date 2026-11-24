@@ -493,6 +493,48 @@ These skills are templates. Every `{{TOKEN}}` must be replaced with a value for 
 - `{{OAUTH_SCOPES}}`
 - `{{TECH_OWNER_EMAIL}}`
 
+
+### AGENTSdotmd_template.md (repo root)
+
+- `{{AUTH_IDENTITY_SOURCE}}`
+- `{{AUTH_PROVIDER}}`
+- `{{BRAND_SOURCE}}`
+- `{{CI_STATUS_NOTE}}`
+- `{{CONTEXT_BUDGET}}`
+- `{{DB_QUERY_CMD}}`
+- `{{DB_SEED_CMD}}`
+- `{{DEFAULT_BRANCH}}`
+- `{{DEPS_DIR}}`
+- `{{DEV_AUTH_NOTE}}`
+- `{{DOCS_DIR}}`
+- `{{E2E_DIR}}`
+- `{{E2E_RUN_CMDS}}`
+- `{{E2E_TOOL}}`
+- `{{EXAMPLE_SURFACE_1}}`
+- `{{EXAMPLE_SURFACE_2}}`
+- `{{GOVERNANCE_NOTE}}`
+- `{{HANDOFF_DIR}}`
+- `{{HIGH_RISK_AREAS}}`
+- `{{OPEN_QUESTIONS_SECTION}}`
+- `{{ORG_NAME}}`
+- `{{PLANS_DIR}}`
+- `{{PRODUCT_RULE_N}}`
+- `{{PROJECT_NAME}}`
+- `{{PROJECT_SUMMARY}}`
+- `{{ROLE_LIST}}`
+- `{{SECRET_MANAGER}}`
+- `{{SPEC_HISTORY_NOTE}}`
+- `{{SPEC_PATH}}`
+- `{{STACK_DECISION_REFS}}`
+- `{{STACK_SUMMARY}}`
+- `{{SUBAGENT_CONTEXT_BUDGET}}`
+- `{{TECH_OWNER_NAME}}`
+- `{{TECH_OWNER_ROLE}}`
+- `{{TEMP_DOCS_DIR}}`
+- `{{TOKENS}}`
+- `{{UNCOMMITTABLE_PATHS}}`
+- `{{WORKTREE_DB_NAME_PATTERN}}`
+- `{{WORKTREE_SKILL}}`
 ## All tokens (A–Z, with use count)
 
 - `{{ACTUAL_CAUSE}}` (1)
@@ -515,7 +557,8 @@ These skills are templates. Every `{{TOKEN}}` must be replaced with a value for 
 - `{{APP_SCHEMA}}` (1)
 - `{{APPS_WITH_API_PREFIX}}` (1)
 - `{{APPS_WITHOUT_API_PREFIX}}` (1)
-- `{{AUTH_PROVIDER}}` (1)
+- `{{AUTH_IDENTITY_SOURCE}}` (1)
+- `{{AUTH_PROVIDER}}` (2)
 - `{{AUTH_STATUS_CMD}}` (1)
 - `{{AUTHENTICATED_DB_ROLE}}` (1)
 - `{{BACKEND_DIR}}` (3)
@@ -530,6 +573,7 @@ These skills are templates. Every `{{TOKEN}}` must be replaced with a value for 
 - `{{BLOCKED_DEPLOY_RECOVERY}}` (1)
 - `{{BODY}}` (1)
 - `{{BRANCH_PROTECTION_NOTE}}` (1)
+- `{{BRAND_SOURCE}}` (1)
 - `{{BROWSER_CLEANUP_SCRIPT}}` (1)
 - `{{BUSINESS_PHONE_NUMBER}}` (4)
 - `{{BUSINESS_USER_1_EMAILS}}` (1)
@@ -544,6 +588,7 @@ These skills are templates. Every `{{TOKEN}}` must be replaced with a value for 
 - `{{CI_GOTCHAS_SCRIPT}}` (1)
 - `{{CI_GOTCHAS_WORKFLOW}}` (1)
 - `{{CI_PROVIDER}}` (2)
+- `{{CI_STATUS_NOTE}}` (1)
 - `{{CLOUD_PROVIDER}}` (3)
 - `{{CODE_HOST}}` (1)
 - `{{CONTACT_1_EMAIL}}` (1)
@@ -559,7 +604,7 @@ These skills are templates. Every `{{TOKEN}}` must be replaced with a value for 
 - `{{CONTACT_N_HANDLE}}` (6)
 - `{{CONTACT_N_NAME}}` (5)
 - `{{CONTACT_N_ROLE}}` (4)
-- `{{CONTEXT_BUDGET}}` (1)
+- `{{CONTEXT_BUDGET}}` (2)
 - `{{CROSS_APP_URL_ENV}}` (1)
 - `{{CUSTOMER_TERM}}` (1)
 - `{{DATA_API}}` (2)
@@ -572,10 +617,13 @@ These skills are templates. Every `{{TOKEN}}` must be replaced with a value for 
 - `{{DB_PLATFORM_MGMT_API}}` (1)
 - `{{DB_PLATFORM}}` (6)
 - `{{DB_PULL_SAMPLE_CMD}}` (1)
+- `{{DB_QUERY_CMD}}` (1)
 - `{{DB_SCHEMA_DOC}}` (1)
-- `{{DEFAULT_BRANCH}}` (44)
+- `{{DB_SEED_CMD}}` (1)
+- `{{DEFAULT_BRANCH}}` (45)
 - `{{DEPS_CLONE_CMD}}` (1)
-- `{{DEPS_DIR}}` (2)
+- `{{DEPS_DIR}}` (3)
+- `{{DEV_AUTH_NOTE}}` (1)
 - `{{DEV_MODE_SHORTCUTS}}` (1)
 - `{{DEV_VERIFICATION_CODE}}` (2)
 - `{{DEVFILL_ENV_FLAG}}` (1)
@@ -585,15 +633,17 @@ These skills are templates. Every `{{TOKEN}}` must be replaced with a value for 
 - `{{DEVFILL_SKILL}}` (2)
 - `{{DEVFILL_SUFFIX_FN}}` (1)
 - `{{DOCS_API_BASE_URL}}` (5)
+- `{{DOCS_DIR}}` (5)
 - `{{DOCS_PROVIDER}}` (6)
 - `{{DOCS_READ_SCOPE}}` (2)
 - `{{DOCS_SHARE_URL_PATTERN}}` (1)
 - `{{DOMAIN_RECORD}}` (2)
 - `{{DOMAIN_ROLE}}` (1)
-- `{{E2E_DIR}}` (1)
+- `{{E2E_DIR}}` (2)
 - `{{E2E_MCP_CONFIG_FILE}}` (1)
 - `{{E2E_MCP_PREFIX}}` (8)
-- `{{E2E_TOOL}}` (15)
+- `{{E2E_RUN_CMDS}}` (1)
+- `{{E2E_TOOL}}` (16)
 - `{{EMAIL_API_BASE_URL}}` (7)
 - `{{EMAIL_OAUTH_TOKEN_ENV}}` (3)
 - `{{EMAIL_PROVIDER}}` (11)
@@ -605,6 +655,8 @@ These skills are templates. Every `{{TOKEN}}` must be replaced with a value for 
 - `{{EVIDENCE_2}}` (1)
 - `{{EVIDENCE_QUERY_NOTES}}` (1)
 - `{{EVIDENCE_SOURCE}}` (1)
+- `{{EXAMPLE_SURFACE_1}}` (1)
+- `{{EXAMPLE_SURFACE_2}}` (1)
 - `{{EXAMPLE_TABLE}}` (2)
 - `{{EXTERNAL_CRON_SERVICE}}` (1)
 - `{{FIX_DETAIL}}` (1)
@@ -626,9 +678,12 @@ These skills are templates. Every `{{TOKEN}}` must be replaced with a value for 
 - `{{GEN_ENUMS_CMD}}` (1)
 - `{{GEN_GRANTS_CMD}}` (1)
 - `{{GENERATED_ENUM_FILES}}` (1)
+- `{{GOVERNANCE_NOTE}}` (1)
 - `{{GRANTS_MANIFEST}}` (4)
+- `{{HANDOFF_DIR}}` (1)
 - `{{HARNESS_WORKTREE_DIR}}` (3)
 - `{{HEALTH_ENDPOINT}}` (1)
+- `{{HIGH_RISK_AREAS}}` (1)
 - `{{HYPOTHESIS_1}}` (1)
 - `{{HYPOTHESIS_2}}` (1)
 - `{{IAC_APPLY_CMD}}` (2)
@@ -670,7 +725,8 @@ These skills are templates. Every `{{TOKEN}}` must be replaced with a value for 
 - `{{OAUTH_TOKENS_PATH}}` (5)
 - `{{OAUTH_USERINFO_URL}}` (1)
 - `{{OPEN_ITEMS}}` (1)
-- `{{ORG_NAME}}` (1)
+- `{{OPEN_QUESTIONS_SECTION}}` (1)
+- `{{ORG_NAME}}` (2)
 - `{{PARAM_1_FIELD}}` (1)
 - `{{PARAM_1}}` (3)
 - `{{PARAM_2_FIELD}}` (1)
@@ -681,7 +737,7 @@ These skills are templates. Every `{{TOKEN}}` must be replaced with a value for 
 - `{{PAYMENT_PROVIDER}}` (1)
 - `{{PERSON_FK}}` (1)
 - `{{PERSON_TABLE}}` (1)
-- `{{PLANS_DIR}}` (1)
+- `{{PLANS_DIR}}` (2)
 - `{{PLATFORM_NAME}}` (9)
 - `{{PR_CHECK_TIME}}` (1)
 - `{{PREINSTALLED_BROWSER_PATH}}` (1)
@@ -697,6 +753,9 @@ These skills are templates. Every `{{TOKEN}}` must be replaced with a value for 
 - `{{PROD_READ_TIMEOUT}}` (1)
 - `{{PROD_READ_TOKEN_ENV}}` (4)
 - `{{PROD_READ_TOKEN_HEADER}}` (1)
+- `{{PRODUCT_RULE_N}}` (1)
+- `{{PROJECT_NAME}}` (1)
+- `{{PROJECT_SUMMARY}}` (1)
 - `{{PUBLIC_DB_ROLE}}` (2)
 - `{{PUSH_API_BASE_URL}}` (3)
 - `{{PUSH_BOT_NAME}}` (4)
@@ -728,6 +787,7 @@ These skills are templates. Every `{{TOKEN}}` must be replaced with a value for 
 - `{{REPORT_SUMMARY}}` (1)
 - `{{REPORTER_ROLE}}` (1)
 - `{{RETIRED_EMAIL_ALIAS}}` (2)
+- `{{ROLE_LIST}}` (1)
 - `{{ROW_CAP_DOC}}` (1)
 - `{{RUNNER_LOCK_TABLE}}` (1)
 - `{{SCENARIO_PARAMS}}` (1)
@@ -735,7 +795,7 @@ These skills are templates. Every `{{TOKEN}}` must be replaced with a value for 
 - `{{SCHEMA_CI_WORKFLOW}}` (1)
 - `{{SCHEMA_LOOKUP_CMD}}` (1)
 - `{{SCHEMA_RELOAD_STEP}}` (1)
-- `{{SECRET_MANAGER}}` (6)
+- `{{SECRET_MANAGER}}` (7)
 - `{{SENSITIVE_DATA_CLASS}}` (5)
 - `{{SERVICE_DB_ROLE}}` (1)
 - `{{SESSION_START_DIR}}` (1)
@@ -754,8 +814,12 @@ These skills are templates. Every `{{TOKEN}}` must be replaced with a value for 
 - `{{SMS_PHONE_NUMBER_ID}}` (2)
 - `{{SMS_PROVIDER}}` (12)
 - `{{SMS_RATE_LIMIT}}` (2)
+- `{{SPEC_HISTORY_NOTE}}` (1)
+- `{{SPEC_PATH}}` (1)
 - `{{SPREADSHEET_API_BASE_URL}}` (3)
+- `{{STACK_DECISION_REFS}}` (1)
 - `{{STACK_GOTCHA}}` (5)
+- `{{STACK_SUMMARY}}` (1)
 - `{{STAGING_ADMIN_EMAIL}}` (1)
 - `{{STAGING_AUTH_TOKEN_URL}}` (1)
 - `{{STAGING_BACKEND_SERVICE_ID}}` (2)
@@ -779,15 +843,19 @@ These skills are templates. Every `{{TOKEN}}` must be replaced with a value for 
 - `{{STAGING_URL_GOTCHA}}` (1)
 - `{{STEP_COMPLETE_FN}}` (1)
 - `{{SUBAGENT_BASELINE_TOKENS}}` (1)
+- `{{SUBAGENT_CONTEXT_BUDGET}}` (1)
 - `{{TECH_OWNER_EMAIL_PATTERN}}` (1)
 - `{{TECH_OWNER_EMAIL}}` (7)
-- `{{TECH_OWNER_NAME}}` (20)
+- `{{TECH_OWNER_NAME}}` (21)
+- `{{TECH_OWNER_ROLE}}` (1)
+- `{{TEMP_DOCS_DIR}}` (1)
 - `{{TEST_ADMIN_EMAIL}}` (4)
 - `{{TEST_PASSWORD_ENV_VAR}}` (9)
 - `{{TEST_ROLE_N}}` (1)
 - `{{TEST_USER_EMAIL}}` (2)
-- `{{TOKENS}}` (16)
+- `{{TOKENS}}` (17)
 - `{{TRANSCRIPT_PROJECT_DIR}}` (3)
+- `{{UNCOMMITTABLE_PATHS}}` (1)
 - `{{UNSLOTTED_BACKEND_PORT}}` (2)
 - `{{UNSLOTTED_FRONTEND_PORT}}` (2)
 - `{{VERIFICATION}}` (1)
@@ -800,4 +868,6 @@ These skills are templates. Every `{{TOKEN}}` must be replaced with a value for 
 - `{{WIZARD_NAME}}` (2)
 - `{{WIZARD_ROUTE_APP_1}}` (2)
 - `{{WIZARD_ROUTE_APP_2}}` (3)
+- `{{WORKTREE_DB_NAME_PATTERN}}` (1)
 - `{{WORKTREE_GC_SCRIPT}}` (1)
+- `{{WORKTREE_SKILL}}` (2)
