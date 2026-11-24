@@ -1,0 +1,14 @@
+{
+  "_note": "TEMPLATE skeleton written by comms/reauth.py. Holds live OAuth refresh tokens once populated: git-ignore it or keep tokens in a secret manager ({{EMAIL_OAUTH_TOKEN_ENV}}). Never commit real values.",
+  "{{TECH_OWNER_EMAIL}}": {
+    "access_token": "{{OAUTH_ACCESS_TOKEN}}",
+    "refresh_token": "{{OAUTH_REFRESH_TOKEN}}",
+    "expires_at": 0,
+    "obtained_at": "{{ISO_TIMESTAMP}}",
+    "scope": "{{OAUTH_SCOPES}}"
+  },
+  "{{AI_ASSISTANT_EMAIL}}": {
+    "refresh_token": "{{OAUTH_REFRESH_TOKEN}}",
+    "scope": "{{OAUTH_SCOPES}}"
+  }
+}

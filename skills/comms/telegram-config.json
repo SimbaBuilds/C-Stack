@@ -1,0 +1,10 @@
+{
+  "_note": "TEMPLATE skeleton. Do not commit real values; prefer env vars ({{PUSH_BOT_TOKEN_ENV}}) or a secret manager. If you keep this file, git-ignore it.",
+  "bot_token": "{{PUSH_BOT_TOKEN}}",
+  "bot_username": "{{PUSH_BOT_NAME}}",
+  "bot_url": "{{PUSH_BOT_URL}}",
+  "default_chat_id": "{{PUSH_CHAT_ID}}",
+  "chats": {
+    "{{CONTACT_N_HANDLE}}": "{{PUSH_CHAT_ID}}"
+  }
+}

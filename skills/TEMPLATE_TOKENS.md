@@ -1,0 +1,803 @@
+# Template tokens
+
+These skills are templates. Every `{{TOKEN}}` must be replaced with a value for the target repo before use.
+
+- Most tokens are self-describing (e.g. `{{STAGING_BACKEND_URL}}`). Numbered tokens (`_1`, `_2`, `_N`) repeat once per app / contact / role — add or delete rows as needed.
+- Tokens ending in `_ENV` / `_ENV_VAR` are the **names** of environment variables, never secret values. Real secrets go in env vars or a secret manager (e.g. Azure Key Vault), never in these files.
+- `${{{X_ENV}}}` becomes `${X_ENV_NAME}` after replacement — replace only the `{{...}}` part.
+- Fill-in bullets like `{{STACK_GOTCHA}}` are for your own stack's lessons; delete them if unused.
+- Some filenames are historical (`comms/quo*.md`, `gmail*.md`, `telegram*`, `drive.md`, `google-oauth.md`, `google-tokens.json`, `debug-examples/waiting-room-below-fold.md`); rename them and update links if you like.
+- Find remaining tokens: `grep -rnoE '\{\{[A-Z0-9_]+\}\}' skills`
+
+## Tokens by skill
+
+### agent-slots/
+
+- `{{APP_1}}`
+- `{{APP_2}}`
+- `{{APP_N}}`
+- `{{BACKEND_FRAMEWORK}}`
+- `{{BACKEND_PORT}}`
+- `{{BACKEND_START_CMD}}`
+- `{{DB_ENGINE}}`
+- `{{DEFAULT_BRANCH}}`
+- `{{E2E_MCP_PREFIX}}`
+- `{{E2E_TOOL}}`
+- `{{FRONTEND_API_URL_ENV}}`
+- `{{FRONTEND_ENV_FILE}}`
+- `{{FRONTEND_FRAMEWORK}}`
+- `{{FRONTEND_PORTS}}`
+- `{{FRONTEND_START_CMD}}`
+- `{{HARNESS_WORKTREE_DIR}}`
+- `{{HEALTH_ENDPOINT}}`
+- `{{LOCAL_BACKEND_URL}}`
+- `{{MIGRATIONS_DIR}}`
+- `{{PLATFORM_NAME}}`
+- `{{REPO_NAME}}`
+- `{{SLOT_BOOT_COST}}`
+- `{{SLOT_COUNT}}`
+- `{{SLOT_SCRIPT}}`
+- `{{STACK_GOTCHA}}`
+- `{{TOKENS}}`
+- `{{UNSLOTTED_BACKEND_PORT}}`
+- `{{UNSLOTTED_FRONTEND_PORT}}`
+- `{{WORKTREE_GC_SCRIPT}}`
+
+### business-user/
+
+- `{{AI_ASSISTANT_NAME}}`
+- `{{BUSINESS_USER_1_EMAILS}}`
+- `{{BUSINESS_USER_1_NAME}}`
+- `{{BUSINESS_USER_2_EMAILS}}`
+- `{{BUSINESS_USER_2_NAME}}`
+- `{{BUSINESS_USER_CLIENTS}}`
+- `{{CODE_HOST}}`
+- `{{DEFAULT_BRANCH}}`
+- `{{DOMAIN_RECORD}}`
+- `{{DOMAIN_ROLE}}`
+- `{{EMAIL_PROVIDER}}`
+- `{{PLANS_DIR}}`
+- `{{PLATFORM_NAME}}`
+- `{{PR_CHECK_TIME}}`
+- `{{PROD_READ_DOC_PATH}}`
+- `{{PROD_READ_ENDPOINT}}`
+- `{{PROD_READ_TOKEN_ENV}}`
+- `{{SHIP_NOTICE_RECIPIENTS_DOC}}`
+- `{{TECH_OWNER_EMAIL_PATTERN}}`
+- `{{TECH_OWNER_NAME}}`
+- `{{TOKENS}}`
+
+### cloud-dev/
+
+- `{{APP_1}}`
+- `{{APP_2}}`
+- `{{APP_LIST}}`
+- `{{APP_SCHEMA}}`
+- `{{BACKEND_DIR}}`
+- `{{BACKEND_HOST_API_KEY_ENV}}`
+- `{{BACKEND_HOST_DEPLOYS_API}}`
+- `{{BACKEND_HOST}}`
+- `{{CROSS_APP_URL_ENV}}`
+- `{{DATA_API}}`
+- `{{DB_CLI}}`
+- `{{DB_PLATFORM_ACCESS_TOKEN_ENV}}`
+- `{{DB_PLATFORM_MGMT_API}}`
+- `{{DEFAULT_BRANCH}}`
+- `{{DEVFILL_SKILL}}`
+- `{{E2E_TOOL}}`
+- `{{EXAMPLE_TABLE}}`
+- `{{FRONTEND_HOST_TEAM_ID_ENV}}`
+- `{{FRONTEND_HOST_TOKEN_ENV}}`
+- `{{FRONTEND_HOST}}`
+- `{{GRANTS_MANIFEST}}`
+- `{{PERSON_FK}}`
+- `{{PERSON_TABLE}}`
+- `{{PREINSTALLED_BROWSER_PATH}}`
+- `{{PREVIEW_REDIRECT_PATTERN}}`
+- `{{PROD_READ_CMD}}`
+- `{{PROD_READ_ENDPOINT}}`
+- `{{PROD_READ_MAX_ROWS}}`
+- `{{PROD_READ_TIMEOUT}}`
+- `{{PROD_READ_TOKEN_ENV}}`
+- `{{PROD_READ_TOKEN_HEADER}}`
+- `{{READABLE_SURFACE_SUMMARY}}`
+- `{{READONLY_ROLE}}`
+- `{{REFRESH_STAGING_CMD}}`
+- `{{REMOTE_E2E_MCP}}`
+- `{{REMOTE_SESSION_ENV_VAR}}`
+- `{{SENSITIVE_DATA_CLASS}}`
+- `{{STAGING_AUTH_TOKEN_URL}}`
+- `{{STAGING_BACKEND_SERVICE_ID}}`
+- `{{STAGING_BACKEND_URL}}`
+- `{{STAGING_DB_URL_ENV}}`
+- `{{STAGING_HEALTH_NOTES}}`
+- `{{STAGING_MIGRATE_CMD}}`
+- `{{STAGING_PUBLIC_KEY_ENV}}`
+- `{{STAGING_SERVICE_KEY_ENV}}`
+- `{{TECH_OWNER_NAME}}`
+- `{{TEST_ADMIN_EMAIL}}`
+- `{{TEST_PASSWORD_ENV_VAR}}`
+- `{{TOKENS}}`
+- `{{WITHHELD_SURFACE_SUMMARY}}`
+
+### comms/
+
+- `{{AI_ASSISTANT_EMAIL}}`
+- `{{AI_ASSISTANT_NAME}}`
+- `{{BODY}}`
+- `{{BUSINESS_PHONE_NUMBER}}`
+- `{{CONTACT_1_EMAIL}}`
+- `{{CONTACT_1_HANDLE}}`
+- `{{CONTACT_1_NAME}}`
+- `{{CONTACT_1_ROLE}}`
+- `{{CONTACT_1_TONE}}`
+- `{{CONTACT_2_EMAIL}}`
+- `{{CONTACT_2_HANDLE}}`
+- `{{CONTACT_2_NAME}}`
+- `{{CONTACT_2_ROLE}}`
+- `{{CONTACT_2_TONE}}`
+- `{{CONTACT_N_HANDLE}}`
+- `{{CONTACT_N_NAME}}`
+- `{{CONTACT_N_ROLE}}`
+- `{{DOCS_API_BASE_URL}}`
+- `{{DOCS_PROVIDER}}`
+- `{{DOCS_READ_SCOPE}}`
+- `{{DOCS_SHARE_URL_PATTERN}}`
+- `{{EMAIL_API_BASE_URL}}`
+- `{{EMAIL_OAUTH_TOKEN_ENV}}`
+- `{{EMAIL_PROVIDER}}`
+- `{{EMAIL_SCOPES}}`
+- `{{EMAIL_SEND_GATE_HOOK}}`
+- `{{METHOD}}`
+- `{{OAUTH_AUTH_URL}}`
+- `{{OAUTH_CLIENT_ID_ENV}}`
+- `{{OAUTH_CLIENT_SECRET_ENV}}`
+- `{{OAUTH_PROVIDER}}`
+- `{{OAUTH_REDIRECT_PORT}}`
+- `{{OAUTH_SCOPE_N}}`
+- `{{OAUTH_SCOPE_USER_EMAIL}}`
+- `{{OAUTH_TOKEN_URL}}`
+- `{{OAUTH_TOKENS_PATH}}`
+- `{{OAUTH_USERINFO_URL}}`
+- `{{ORG_NAME}}`
+- `{{PATH}}`
+- `{{PLATFORM_NAME}}`
+- `{{PRIMARY_EMAIL_ALIAS}}`
+- `{{PUSH_API_BASE_URL}}`
+- `{{PUSH_BOT_NAME}}`
+- `{{PUSH_BOT_TOKEN_ENV}}`
+- `{{PUSH_BOT_TOKEN}}`
+- `{{PUSH_BOT_URL}}`
+- `{{PUSH_CHAT_ID}}`
+- `{{PUSH_PROVIDER}}`
+- `{{PUSH_RATE_LIMIT}}`
+- `{{RETIRED_EMAIL_ALIAS}}`
+- `{{SECRET_MANAGER}}`
+- `{{SHIP_NOTICE_CC}}`
+- `{{SHIP_NOTICE_TO}}`
+- `{{SMS_API_BASE_URL}}`
+- `{{SMS_API_KEY_ENV}}`
+- `{{SMS_AUTH_HEADER}}`
+- `{{SMS_DOCS_URL}}`
+- `{{SMS_INBOUND_MIRROR}}`
+- `{{SMS_MEDIA_URL_PATTERN}}`
+- `{{SMS_PHONE_NUMBER_ID}}`
+- `{{SMS_PROVIDER}}`
+- `{{SMS_RATE_LIMIT}}`
+- `{{SPREADSHEET_API_BASE_URL}}`
+- `{{STACK_GOTCHA}}`
+- `{{TECH_OWNER_EMAIL}}`
+- `{{TECH_OWNER_NAME}}`
+- `{{TOKENS}}`
+
+### context-usage/
+
+- `{{CONTEXT_BUDGET}}`
+- `{{SESSION_START_DIR}}`
+- `{{SUBAGENT_BASELINE_TOKENS}}`
+- `{{TOKENS}}`
+- `{{TRANSCRIPT_PROJECT_DIR}}`
+
+### debug-examples/
+
+- `{{ACTUAL_CAUSE}}`
+- `{{APP_1}}`
+- `{{BACKEND_HOST}}`
+- `{{CASE_DATE}}`
+- `{{CASE_N_SHAPE}}`
+- `{{CASE_N_SLUG}}`
+- `{{CASE_N_TITLE}}`
+- `{{DB_ENGINE}}`
+- `{{EVIDENCE_1}}`
+- `{{EVIDENCE_2}}`
+- `{{EVIDENCE_QUERY_NOTES}}`
+- `{{EVIDENCE_SOURCE}}`
+- `{{FIX_DETAIL}}`
+- `{{FIX_SUMMARY}}`
+- `{{HYPOTHESIS_1}}`
+- `{{HYPOTHESIS_2}}`
+- `{{LESSON_1}}`
+- `{{LESSON_2}}`
+- `{{OPEN_ITEMS}}`
+- `{{PLATFORM_NAME}}`
+- `{{PROD_READ_ENDPOINT}}`
+- `{{REPORT_CHANNEL}}`
+- `{{REPORT_QUOTE}}`
+- `{{REPORT_SUMMARY}}`
+- `{{REPORTER_ROLE}}`
+- `{{SMS_PROVIDER}}`
+- `{{TOKENS}}`
+- `{{VERIFICATION}}`
+- `{{WHY_KEEP}}`
+- `{{WHY_WRONG_1}}`
+- `{{WHY_WRONG_2}}`
+
+### intake-devfill/
+
+- `{{APP_1_DEVFILL_PATH}}`
+- `{{APP_1}}`
+- `{{APP_2_DEVFILL_PATH}}`
+- `{{APP_2}}`
+- `{{APP_N}}`
+- `{{DEV_VERIFICATION_CODE}}`
+- `{{DEVFILL_ENV_FLAG}}`
+- `{{DEVFILL_FN}}`
+- `{{DEVFILL_FROM_QUERY_FN}}`
+- `{{DEVFILL_PREREQ}}`
+- `{{DEVFILL_SUFFIX_FN}}`
+- `{{E2E_TOOL}}`
+- `{{FUNNEL_START_ROUTE}}`
+- `{{LOCAL_ENV_FILE}}`
+- `{{LOCAL_FRONTEND_URL_APP_1}}`
+- `{{LOCAL_FRONTEND_URL_APP_2}}`
+- `{{LOCAL_FRONTEND_URL_APP_N}}`
+- `{{PARAM_1_FIELD}}`
+- `{{PARAM_1}}`
+- `{{PARAM_2_FIELD}}`
+- `{{PARAM_2}}`
+- `{{PARAM_N_FIELD}}`
+- `{{PARAM_N}}`
+- `{{PLATFORM_NAME}}`
+- `{{QUIZ_DEVFILL_FN}}`
+- `{{QUIZ_DEVFILL_PATH}}`
+- `{{QUIZ_NAME}}`
+- `{{QUIZ_START_ROUTE_APP_1}}`
+- `{{QUIZ_START_ROUTE_APP_N}}`
+- `{{RECORD_ID_PARAM}}`
+- `{{SCENARIO_PARAMS}}`
+- `{{STEP_COMPLETE_FN}}`
+- `{{TOKENS}}`
+- `{{WIZARD_DATA_TYPE}}`
+- `{{WIZARD_NAME}}`
+- `{{WIZARD_ROUTE_APP_1}}`
+- `{{WIZARD_ROUTE_APP_2}}`
+
+### local-db/
+
+- `{{DB_CLI_RESET_CMD}}`
+- `{{DB_ENGINE}}`
+- `{{DB_PULL_SAMPLE_CMD}}`
+- `{{DB_SCHEMA_DOC}}`
+- `{{LOCAL_DB_CONNECT_CMD}}`
+- `{{LOCAL_DB_RESET_CMD}}`
+- `{{LOCAL_DB_START_CMD}}`
+- `{{LOCAL_DEV_DOC}}`
+- `{{LOCAL_MIGRATION_LIST_CMD}}`
+- `{{MIGRATION_LEDGER_TABLE}}`
+- `{{MIGRATIONS_DIR}}`
+- `{{PROD_DUMP_CMD}}`
+- `{{REMOTE_DATA_DUMP_CMD}}`
+- `{{REMOTE_SCHEMA_DUMP_CMD}}`
+- `{{SCHEMA_LOOKUP_CMD}}`
+- `{{TEST_ADMIN_EMAIL}}`
+- `{{TEST_PASSWORD_ENV_VAR}}`
+- `{{TEST_USER_EMAIL}}`
+- `{{TOKENS}}`
+
+### migrations/
+
+- `{{ALLOW_BASELINE_FLAG}}`
+- `{{AUTHENTICATED_DB_ROLE}}`
+- `{{CI_PROVIDER}}`
+- `{{CLOUD_PROVIDER}}`
+- `{{DATA_API}}`
+- `{{DB_CLI}}`
+- `{{DB_ENGINE}}`
+- `{{DB_PLATFORM}}`
+- `{{DEFAULT_BRANCH}}`
+- `{{EXTERNAL_CRON_SERVICE}}`
+- `{{GEN_ENUMS_CMD}}`
+- `{{GEN_GRANTS_CMD}}`
+- `{{GENERATED_ENUM_FILES}}`
+- `{{GRANTS_MANIFEST}}`
+- `{{IAC_APPLY_CMD}}`
+- `{{IAC_PLAN_CMD}}`
+- `{{IAC_TOOL}}`
+- `{{INTERNAL_CRON_ROUTE}}`
+- `{{MIGRATE_PROD_CMD}}`
+- `{{MIGRATION_TIMESTAMP_CMD}}`
+- `{{MIGRATIONS_DIR}}`
+- `{{PUBLIC_DB_ROLE}}`
+- `{{REPO_NAME}}`
+- `{{RUNNER_LOCK_TABLE}}`
+- `{{SCHEDULER}}`
+- `{{SECRET_MANAGER}}`
+- `{{SERVICE_DB_ROLE}}`
+- `{{STACK_GOTCHA}}`
+- `{{TOKENS}}`
+
+### prod-db-read/
+
+- `{{CLOUD_PROVIDER}}`
+- `{{DB_CLI}}`
+- `{{DB_ENGINE}}`
+- `{{DB_PLATFORM}}`
+- `{{EXAMPLE_TABLE}}`
+- `{{FULLY_REVOKED_TABLES}}`
+- `{{GRANTS_MANIFEST}}`
+- `{{MIGRATE_PROD_CMD}}`
+- `{{PROD_DB_TRANSPORT}}`
+- `{{PROD_READ_CMD}}`
+- `{{READONLY_ROLE_SECRET_NAME}}`
+- `{{READONLY_ROLE}}`
+- `{{REMOTE_SESSION_ENV_VAR}}`
+- `{{SECRET_MANAGER}}`
+- `{{SENSITIVE_DATA_CLASS}}`
+- `{{TOKENS}}`
+
+### prod-migrations/
+
+- `{{ALLOW_REPLAY_FLAG}}`
+- `{{ALLOW_UNMERGED_FLAG}}`
+- `{{BASELINE_VERSION}}`
+- `{{CLOUD_PROVIDER}}`
+- `{{DB_CLI}}`
+- `{{DB_ENGINE}}`
+- `{{DB_PLATFORM}}`
+- `{{DEFAULT_BRANCH}}`
+- `{{MIGRATE_PROD_CMD}}`
+- `{{MIGRATION_LEDGER_TABLE}}`
+- `{{MIGRATIONS_DIR}}`
+- `{{PROD_DB_TRANSPORT}}`
+- `{{REPLAY_GUARD_SCRIPT}}`
+- `{{SCHEMA_RELOAD_STEP}}`
+- `{{TOKENS}}`
+
+### shipping/
+
+- `{{AGENT_SLOT_SCRIPT}}`
+- `{{BACKEND_HEALTH_ENDPOINT}}`
+- `{{BACKEND_HOST}}`
+- `{{BLOCKED_DEPLOY_RECOVERY}}`
+- `{{BRANCH_PROTECTION_NOTE}}`
+- `{{CI_GOTCHAS_SCRIPT}}`
+- `{{CI_GOTCHAS_WORKFLOW}}`
+- `{{CI_PROVIDER}}`
+- `{{DB_CHECKS_SCRIPT}}`
+- `{{DB_ENGINE}}`
+- `{{DEFAULT_BRANCH}}`
+- `{{E2E_TOOL}}`
+- `{{FRONTEND_BUILD_CMD}}`
+- `{{FRONTEND_DEPLOY_CHECK}}`
+- `{{FRONTEND_HOST}}`
+- `{{IAC_APPLY_CMD}}`
+- `{{MIGRATE_PROD_CMD}}`
+- `{{MIGRATE_UNMERGED_OVERRIDE}}`
+- `{{MIGRATIONS_DIR}}`
+- `{{REPO_NAME}}`
+- `{{SCHEMA_CI_WORKFLOW}}`
+- `{{TOKENS}}`
+- `{{VERIFY_DEPLOY_SCRIPT}}`
+
+### staging/
+
+- `{{APP_1}}`
+- `{{APP_2}}`
+- `{{APP_LIST}}`
+- `{{APP_N}}`
+- `{{BACKEND_DIR}}`
+- `{{BACKEND_FRAMEWORK}}`
+- `{{BACKEND_HOST}}`
+- `{{CUSTOMER_TERM}}`
+- `{{DB_CLI_STATE_DIR}}`
+- `{{DB_PLATFORM}}`
+- `{{DEFAULT_BRANCH}}`
+- `{{E2E_TOOL}}`
+- `{{FRONTEND_DEPLOY_CONFIG}}`
+- `{{FRONTEND_HOST}}`
+- `{{MIGRATE_PROD_CMD}}`
+- `{{PAYMENT_PROVIDER}}`
+- `{{PLATFORM_NAME}}`
+- `{{PROD_BACKEND_SERVICE_ID}}`
+- `{{REFRESH_STAGING_SCRIPT}}`
+- `{{ROW_CAP_DOC}}`
+- `{{SECRET_MANAGER}}`
+- `{{STAGING_ADMIN_EMAIL}}`
+- `{{STAGING_BACKEND_SERVICE_ID}}`
+- `{{STAGING_BACKEND_URL}}`
+- `{{STAGING_DB_PASSWORD_ENV}}`
+- `{{STAGING_DB_URL}}`
+- `{{STAGING_FRONTEND_URL_APP_1}}`
+- `{{STAGING_FRONTEND_URL_APP_2}}`
+- `{{STAGING_FRONTEND_URL_APP_N}}`
+- `{{STAGING_LINK_ENV_VARS}}`
+- `{{STAGING_MIGRATE_CMD}}`
+- `{{STAGING_PROD_DIVERGENCE}}`
+- `{{STAGING_ROLE_N_EMAIL}}`
+- `{{STAGING_ROLE_N_PORTAL}}`
+- `{{STAGING_TENANT_2_EMAIL}}`
+- `{{STAGING_TEST_PASSWORD_ENV_VAR}}`
+- `{{STAGING_URL_GOTCHA}}`
+- `{{TOKENS}}`
+
+### testing/
+
+- `{{ADMIN_SEED_SCRIPT}}`
+- `{{API_PREFIX}}`
+- `{{API_TOKEN_SCRIPT}}`
+- `{{API_URL_CONVENTION_DOC}}`
+- `{{APP_1}}`
+- `{{APP_2}}`
+- `{{APPS_WITH_API_PREFIX}}`
+- `{{APPS_WITHOUT_API_PREFIX}}`
+- `{{AUTH_PROVIDER}}`
+- `{{AUTH_STATUS_CMD}}`
+- `{{BACKEND_FRAMEWORK}}`
+- `{{BACKEND_PORT}}`
+- `{{BACKEND_START_CMD}}`
+- `{{BROWSER_CLEANUP_SCRIPT}}`
+- `{{DB_CLI}}`
+- `{{DB_ENGINE}}`
+- `{{DEPS_CLONE_CMD}}`
+- `{{DEPS_DIR}}`
+- `{{DEV_MODE_SHORTCUTS}}`
+- `{{DEVFILL_SKILL}}`
+- `{{E2E_DIR}}`
+- `{{E2E_MCP_CONFIG_FILE}}`
+- `{{E2E_MCP_PREFIX}}`
+- `{{E2E_TOOL}}`
+- `{{ENDPOINT_PATH}}`
+- `{{ENTRY_PATH}}`
+- `{{FRONTEND_API_URL_ENV}}`
+- `{{FRONTEND_DEV_PORT_CMD}}`
+- `{{FRONTEND_ENV_FILE}}`
+- `{{FRONTEND_FRAMEWORK}}`
+- `{{FRONTEND_HOST}}`
+- `{{FRONTEND_PORTS}}`
+- `{{FRONTEND_START_CMD}}`
+- `{{HARNESS_WORKTREE_DIR}}`
+- `{{LOCAL_AUTH_TOKEN_URL}}`
+- `{{LOCAL_BACKEND_URL}}`
+- `{{LOCAL_FRONTEND_URL_APP_N}}`
+- `{{MOBILE_SURFACES}}`
+- `{{PLATFORM_NAME}}`
+- `{{REPO_NAME}}`
+- `{{SLOT_SCRIPT}}`
+- `{{STACK_GOTCHA}}`
+- `{{STAGING_FRONTEND_URL_APP_N}}`
+- `{{TEST_ADMIN_EMAIL}}`
+- `{{TEST_PASSWORD_ENV_VAR}}`
+- `{{TEST_ROLE_N}}`
+- `{{TEST_USER_EMAIL}}`
+- `{{TOKENS}}`
+- `{{UNSLOTTED_BACKEND_PORT}}`
+- `{{UNSLOTTED_FRONTEND_PORT}}`
+
+### google-tokens.json
+
+- `{{AI_ASSISTANT_EMAIL}}`
+- `{{EMAIL_OAUTH_TOKEN_ENV}}`
+- `{{ISO_TIMESTAMP}}`
+- `{{OAUTH_ACCESS_TOKEN}}`
+- `{{OAUTH_REFRESH_TOKEN}}`
+- `{{OAUTH_SCOPES}}`
+- `{{TECH_OWNER_EMAIL}}`
+
+## All tokens (A–Z, with use count)
+
+- `{{ACTUAL_CAUSE}}` (1)
+- `{{ADMIN_SEED_SCRIPT}}` (1)
+- `{{AGENT_SLOT_SCRIPT}}` (1)
+- `{{AI_ASSISTANT_EMAIL}}` (9)
+- `{{AI_ASSISTANT_NAME}}` (14)
+- `{{ALLOW_BASELINE_FLAG}}` (1)
+- `{{ALLOW_REPLAY_FLAG}}` (1)
+- `{{ALLOW_UNMERGED_FLAG}}` (1)
+- `{{API_PREFIX}}` (9)
+- `{{API_TOKEN_SCRIPT}}` (2)
+- `{{API_URL_CONVENTION_DOC}}` (1)
+- `{{APP_1_DEVFILL_PATH}}` (1)
+- `{{APP_1}}` (10)
+- `{{APP_2_DEVFILL_PATH}}` (1)
+- `{{APP_2}}` (10)
+- `{{APP_LIST}}` (2)
+- `{{APP_N}}` (3)
+- `{{APP_SCHEMA}}` (1)
+- `{{APPS_WITH_API_PREFIX}}` (1)
+- `{{APPS_WITHOUT_API_PREFIX}}` (1)
+- `{{AUTH_PROVIDER}}` (1)
+- `{{AUTH_STATUS_CMD}}` (1)
+- `{{AUTHENTICATED_DB_ROLE}}` (1)
+- `{{BACKEND_DIR}}` (3)
+- `{{BACKEND_FRAMEWORK}}` (7)
+- `{{BACKEND_HEALTH_ENDPOINT}}` (1)
+- `{{BACKEND_HOST_API_KEY_ENV}}` (2)
+- `{{BACKEND_HOST_DEPLOYS_API}}` (1)
+- `{{BACKEND_HOST}}` (8)
+- `{{BACKEND_PORT}}` (8)
+- `{{BACKEND_START_CMD}}` (2)
+- `{{BASELINE_VERSION}}` (1)
+- `{{BLOCKED_DEPLOY_RECOVERY}}` (1)
+- `{{BODY}}` (1)
+- `{{BRANCH_PROTECTION_NOTE}}` (1)
+- `{{BROWSER_CLEANUP_SCRIPT}}` (1)
+- `{{BUSINESS_PHONE_NUMBER}}` (4)
+- `{{BUSINESS_USER_1_EMAILS}}` (1)
+- `{{BUSINESS_USER_1_NAME}}` (3)
+- `{{BUSINESS_USER_2_EMAILS}}` (1)
+- `{{BUSINESS_USER_2_NAME}}` (1)
+- `{{BUSINESS_USER_CLIENTS}}` (1)
+- `{{CASE_DATE}}` (3)
+- `{{CASE_N_SHAPE}}` (1)
+- `{{CASE_N_SLUG}}` (2)
+- `{{CASE_N_TITLE}}` (1)
+- `{{CI_GOTCHAS_SCRIPT}}` (1)
+- `{{CI_GOTCHAS_WORKFLOW}}` (1)
+- `{{CI_PROVIDER}}` (2)
+- `{{CLOUD_PROVIDER}}` (3)
+- `{{CODE_HOST}}` (1)
+- `{{CONTACT_1_EMAIL}}` (1)
+- `{{CONTACT_1_HANDLE}}` (1)
+- `{{CONTACT_1_NAME}}` (1)
+- `{{CONTACT_1_ROLE}}` (1)
+- `{{CONTACT_1_TONE}}` (1)
+- `{{CONTACT_2_EMAIL}}` (1)
+- `{{CONTACT_2_HANDLE}}` (1)
+- `{{CONTACT_2_NAME}}` (2)
+- `{{CONTACT_2_ROLE}}` (1)
+- `{{CONTACT_2_TONE}}` (1)
+- `{{CONTACT_N_HANDLE}}` (6)
+- `{{CONTACT_N_NAME}}` (5)
+- `{{CONTACT_N_ROLE}}` (4)
+- `{{CONTEXT_BUDGET}}` (1)
+- `{{CROSS_APP_URL_ENV}}` (1)
+- `{{CUSTOMER_TERM}}` (1)
+- `{{DATA_API}}` (2)
+- `{{DB_CHECKS_SCRIPT}}` (1)
+- `{{DB_CLI_RESET_CMD}}` (1)
+- `{{DB_CLI_STATE_DIR}}` (1)
+- `{{DB_CLI}}` (10)
+- `{{DB_ENGINE}}` (9)
+- `{{DB_PLATFORM_ACCESS_TOKEN_ENV}}` (3)
+- `{{DB_PLATFORM_MGMT_API}}` (1)
+- `{{DB_PLATFORM}}` (6)
+- `{{DB_PULL_SAMPLE_CMD}}` (1)
+- `{{DB_SCHEMA_DOC}}` (1)
+- `{{DEFAULT_BRANCH}}` (44)
+- `{{DEPS_CLONE_CMD}}` (1)
+- `{{DEPS_DIR}}` (2)
+- `{{DEV_MODE_SHORTCUTS}}` (1)
+- `{{DEV_VERIFICATION_CODE}}` (2)
+- `{{DEVFILL_ENV_FLAG}}` (1)
+- `{{DEVFILL_FN}}` (1)
+- `{{DEVFILL_FROM_QUERY_FN}}` (1)
+- `{{DEVFILL_PREREQ}}` (1)
+- `{{DEVFILL_SKILL}}` (2)
+- `{{DEVFILL_SUFFIX_FN}}` (1)
+- `{{DOCS_API_BASE_URL}}` (5)
+- `{{DOCS_PROVIDER}}` (6)
+- `{{DOCS_READ_SCOPE}}` (2)
+- `{{DOCS_SHARE_URL_PATTERN}}` (1)
+- `{{DOMAIN_RECORD}}` (2)
+- `{{DOMAIN_ROLE}}` (1)
+- `{{E2E_DIR}}` (1)
+- `{{E2E_MCP_CONFIG_FILE}}` (1)
+- `{{E2E_MCP_PREFIX}}` (8)
+- `{{E2E_TOOL}}` (15)
+- `{{EMAIL_API_BASE_URL}}` (7)
+- `{{EMAIL_OAUTH_TOKEN_ENV}}` (3)
+- `{{EMAIL_PROVIDER}}` (11)
+- `{{EMAIL_SCOPES}}` (2)
+- `{{EMAIL_SEND_GATE_HOOK}}` (2)
+- `{{ENDPOINT_PATH}}` (1)
+- `{{ENTRY_PATH}}` (1)
+- `{{EVIDENCE_1}}` (1)
+- `{{EVIDENCE_2}}` (1)
+- `{{EVIDENCE_QUERY_NOTES}}` (1)
+- `{{EVIDENCE_SOURCE}}` (1)
+- `{{EXAMPLE_TABLE}}` (2)
+- `{{EXTERNAL_CRON_SERVICE}}` (1)
+- `{{FIX_DETAIL}}` (1)
+- `{{FIX_SUMMARY}}` (1)
+- `{{FRONTEND_API_URL_ENV}}` (4)
+- `{{FRONTEND_BUILD_CMD}}` (1)
+- `{{FRONTEND_DEPLOY_CHECK}}` (1)
+- `{{FRONTEND_DEPLOY_CONFIG}}` (1)
+- `{{FRONTEND_DEV_PORT_CMD}}` (3)
+- `{{FRONTEND_ENV_FILE}}` (2)
+- `{{FRONTEND_FRAMEWORK}}` (3)
+- `{{FRONTEND_HOST_TEAM_ID_ENV}}` (1)
+- `{{FRONTEND_HOST_TOKEN_ENV}}` (1)
+- `{{FRONTEND_HOST}}` (9)
+- `{{FRONTEND_PORTS}}` (4)
+- `{{FRONTEND_START_CMD}}` (2)
+- `{{FULLY_REVOKED_TABLES}}` (1)
+- `{{FUNNEL_START_ROUTE}}` (1)
+- `{{GEN_ENUMS_CMD}}` (1)
+- `{{GEN_GRANTS_CMD}}` (1)
+- `{{GENERATED_ENUM_FILES}}` (1)
+- `{{GRANTS_MANIFEST}}` (4)
+- `{{HARNESS_WORKTREE_DIR}}` (3)
+- `{{HEALTH_ENDPOINT}}` (1)
+- `{{HYPOTHESIS_1}}` (1)
+- `{{HYPOTHESIS_2}}` (1)
+- `{{IAC_APPLY_CMD}}` (2)
+- `{{IAC_PLAN_CMD}}` (1)
+- `{{IAC_TOOL}}` (2)
+- `{{INTERNAL_CRON_ROUTE}}` (1)
+- `{{ISO_TIMESTAMP}}` (1)
+- `{{LESSON_1}}` (1)
+- `{{LESSON_2}}` (1)
+- `{{LOCAL_AUTH_TOKEN_URL}}` (1)
+- `{{LOCAL_BACKEND_URL}}` (3)
+- `{{LOCAL_DB_CONNECT_CMD}}` (2)
+- `{{LOCAL_DB_RESET_CMD}}` (2)
+- `{{LOCAL_DB_START_CMD}}` (1)
+- `{{LOCAL_DEV_DOC}}` (1)
+- `{{LOCAL_ENV_FILE}}` (1)
+- `{{LOCAL_FRONTEND_URL_APP_1}}` (2)
+- `{{LOCAL_FRONTEND_URL_APP_2}}` (1)
+- `{{LOCAL_FRONTEND_URL_APP_N}}` (2)
+- `{{LOCAL_MIGRATION_LIST_CMD}}` (1)
+- `{{METHOD}}` (1)
+- `{{MIGRATE_PROD_CMD}}` (18)
+- `{{MIGRATE_UNMERGED_OVERRIDE}}` (1)
+- `{{MIGRATION_LEDGER_TABLE}}` (2)
+- `{{MIGRATION_TIMESTAMP_CMD}}` (1)
+- `{{MIGRATIONS_DIR}}` (6)
+- `{{MOBILE_SURFACES}}` (1)
+- `{{OAUTH_ACCESS_TOKEN}}` (1)
+- `{{OAUTH_AUTH_URL}}` (1)
+- `{{OAUTH_CLIENT_ID_ENV}}` (5)
+- `{{OAUTH_CLIENT_SECRET_ENV}}` (5)
+- `{{OAUTH_PROVIDER}}` (3)
+- `{{OAUTH_REDIRECT_PORT}}` (2)
+- `{{OAUTH_REFRESH_TOKEN}}` (2)
+- `{{OAUTH_SCOPE_N}}` (1)
+- `{{OAUTH_SCOPE_USER_EMAIL}}` (1)
+- `{{OAUTH_SCOPES}}` (2)
+- `{{OAUTH_TOKEN_URL}}` (2)
+- `{{OAUTH_TOKENS_PATH}}` (5)
+- `{{OAUTH_USERINFO_URL}}` (1)
+- `{{OPEN_ITEMS}}` (1)
+- `{{ORG_NAME}}` (1)
+- `{{PARAM_1_FIELD}}` (1)
+- `{{PARAM_1}}` (3)
+- `{{PARAM_2_FIELD}}` (1)
+- `{{PARAM_2}}` (2)
+- `{{PARAM_N_FIELD}}` (1)
+- `{{PARAM_N}}` (2)
+- `{{PATH}}` (1)
+- `{{PAYMENT_PROVIDER}}` (1)
+- `{{PERSON_FK}}` (1)
+- `{{PERSON_TABLE}}` (1)
+- `{{PLANS_DIR}}` (1)
+- `{{PLATFORM_NAME}}` (9)
+- `{{PR_CHECK_TIME}}` (1)
+- `{{PREINSTALLED_BROWSER_PATH}}` (1)
+- `{{PREVIEW_REDIRECT_PATTERN}}` (1)
+- `{{PRIMARY_EMAIL_ALIAS}}` (2)
+- `{{PROD_BACKEND_SERVICE_ID}}` (1)
+- `{{PROD_DB_TRANSPORT}}` (2)
+- `{{PROD_DUMP_CMD}}` (1)
+- `{{PROD_READ_CMD}}` (6)
+- `{{PROD_READ_DOC_PATH}}` (3)
+- `{{PROD_READ_ENDPOINT}}` (3)
+- `{{PROD_READ_MAX_ROWS}}` (1)
+- `{{PROD_READ_TIMEOUT}}` (1)
+- `{{PROD_READ_TOKEN_ENV}}` (4)
+- `{{PROD_READ_TOKEN_HEADER}}` (1)
+- `{{PUBLIC_DB_ROLE}}` (2)
+- `{{PUSH_API_BASE_URL}}` (3)
+- `{{PUSH_BOT_NAME}}` (4)
+- `{{PUSH_BOT_TOKEN_ENV}}` (4)
+- `{{PUSH_BOT_TOKEN}}` (1)
+- `{{PUSH_BOT_URL}}` (2)
+- `{{PUSH_CHAT_ID}}` (4)
+- `{{PUSH_PROVIDER}}` (7)
+- `{{PUSH_RATE_LIMIT}}` (1)
+- `{{QUIZ_DEVFILL_FN}}` (1)
+- `{{QUIZ_DEVFILL_PATH}}` (1)
+- `{{QUIZ_NAME}}` (1)
+- `{{QUIZ_START_ROUTE_APP_1}}` (1)
+- `{{QUIZ_START_ROUTE_APP_N}}` (1)
+- `{{READABLE_SURFACE_SUMMARY}}` (1)
+- `{{READONLY_ROLE_SECRET_NAME}}` (1)
+- `{{READONLY_ROLE}}` (4)
+- `{{RECORD_ID_PARAM}}` (1)
+- `{{REFRESH_STAGING_CMD}}` (2)
+- `{{REFRESH_STAGING_SCRIPT}}` (8)
+- `{{REMOTE_DATA_DUMP_CMD}}` (1)
+- `{{REMOTE_E2E_MCP}}` (1)
+- `{{REMOTE_SCHEMA_DUMP_CMD}}` (1)
+- `{{REMOTE_SESSION_ENV_VAR}}` (2)
+- `{{REPLAY_GUARD_SCRIPT}}` (1)
+- `{{REPO_NAME}}` (4)
+- `{{REPORT_CHANNEL}}` (1)
+- `{{REPORT_QUOTE}}` (1)
+- `{{REPORT_SUMMARY}}` (1)
+- `{{REPORTER_ROLE}}` (1)
+- `{{RETIRED_EMAIL_ALIAS}}` (2)
+- `{{ROW_CAP_DOC}}` (1)
+- `{{RUNNER_LOCK_TABLE}}` (1)
+- `{{SCENARIO_PARAMS}}` (1)
+- `{{SCHEDULER}}` (2)
+- `{{SCHEMA_CI_WORKFLOW}}` (1)
+- `{{SCHEMA_LOOKUP_CMD}}` (1)
+- `{{SCHEMA_RELOAD_STEP}}` (1)
+- `{{SECRET_MANAGER}}` (6)
+- `{{SENSITIVE_DATA_CLASS}}` (5)
+- `{{SERVICE_DB_ROLE}}` (1)
+- `{{SESSION_START_DIR}}` (1)
+- `{{SHIP_NOTICE_CC}}` (2)
+- `{{SHIP_NOTICE_RECIPIENTS_DOC}}` (1)
+- `{{SHIP_NOTICE_TO}}` (2)
+- `{{SLOT_BOOT_COST}}` (1)
+- `{{SLOT_COUNT}}` (1)
+- `{{SLOT_SCRIPT}}` (14)
+- `{{SMS_API_BASE_URL}}` (6)
+- `{{SMS_API_KEY_ENV}}` (5)
+- `{{SMS_AUTH_HEADER}}` (2)
+- `{{SMS_DOCS_URL}}` (1)
+- `{{SMS_INBOUND_MIRROR}}` (1)
+- `{{SMS_MEDIA_URL_PATTERN}}` (1)
+- `{{SMS_PHONE_NUMBER_ID}}` (2)
+- `{{SMS_PROVIDER}}` (12)
+- `{{SMS_RATE_LIMIT}}` (2)
+- `{{SPREADSHEET_API_BASE_URL}}` (3)
+- `{{STACK_GOTCHA}}` (5)
+- `{{STAGING_ADMIN_EMAIL}}` (1)
+- `{{STAGING_AUTH_TOKEN_URL}}` (1)
+- `{{STAGING_BACKEND_SERVICE_ID}}` (2)
+- `{{STAGING_BACKEND_URL}}` (2)
+- `{{STAGING_DB_PASSWORD_ENV}}` (2)
+- `{{STAGING_DB_URL_ENV}}` (2)
+- `{{STAGING_DB_URL}}` (1)
+- `{{STAGING_FRONTEND_URL_APP_1}}` (1)
+- `{{STAGING_FRONTEND_URL_APP_2}}` (1)
+- `{{STAGING_FRONTEND_URL_APP_N}}` (2)
+- `{{STAGING_HEALTH_NOTES}}` (1)
+- `{{STAGING_LINK_ENV_VARS}}` (1)
+- `{{STAGING_MIGRATE_CMD}}` (4)
+- `{{STAGING_PROD_DIVERGENCE}}` (1)
+- `{{STAGING_PUBLIC_KEY_ENV}}` (2)
+- `{{STAGING_ROLE_N_EMAIL}}` (1)
+- `{{STAGING_ROLE_N_PORTAL}}` (1)
+- `{{STAGING_SERVICE_KEY_ENV}}` (2)
+- `{{STAGING_TENANT_2_EMAIL}}` (1)
+- `{{STAGING_TEST_PASSWORD_ENV_VAR}}` (1)
+- `{{STAGING_URL_GOTCHA}}` (1)
+- `{{STEP_COMPLETE_FN}}` (1)
+- `{{SUBAGENT_BASELINE_TOKENS}}` (1)
+- `{{TECH_OWNER_EMAIL_PATTERN}}` (1)
+- `{{TECH_OWNER_EMAIL}}` (7)
+- `{{TECH_OWNER_NAME}}` (20)
+- `{{TEST_ADMIN_EMAIL}}` (4)
+- `{{TEST_PASSWORD_ENV_VAR}}` (9)
+- `{{TEST_ROLE_N}}` (1)
+- `{{TEST_USER_EMAIL}}` (2)
+- `{{TOKENS}}` (16)
+- `{{TRANSCRIPT_PROJECT_DIR}}` (3)
+- `{{UNSLOTTED_BACKEND_PORT}}` (2)
+- `{{UNSLOTTED_FRONTEND_PORT}}` (2)
+- `{{VERIFICATION}}` (1)
+- `{{VERIFY_DEPLOY_SCRIPT}}` (3)
+- `{{WHY_KEEP}}` (1)
+- `{{WHY_WRONG_1}}` (1)
+- `{{WHY_WRONG_2}}` (1)
+- `{{WITHHELD_SURFACE_SUMMARY}}` (1)
+- `{{WIZARD_DATA_TYPE}}` (1)
+- `{{WIZARD_NAME}}` (2)
+- `{{WIZARD_ROUTE_APP_1}}` (2)
+- `{{WIZARD_ROUTE_APP_2}}` (3)
+- `{{WORKTREE_GC_SCRIPT}}` (1)
