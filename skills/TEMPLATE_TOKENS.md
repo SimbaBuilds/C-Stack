@@ -504,12 +504,8 @@ These skills are templates. Every `{{TOKEN}}` must be replaced with a value for 
 - `{{DB_QUERY_CMD}}`
 - `{{DB_SEED_CMD}}`
 - `{{DEFAULT_BRANCH}}`
-- `{{DEPS_DIR}}`
 - `{{DEV_AUTH_NOTE}}`
-- `{{DOCS_DIR}}`
-- `{{E2E_DIR}}`
 - `{{E2E_RUN_CMDS}}`
-- `{{E2E_TOOL}}`
 - `{{EXAMPLE_SURFACE_1}}`
 - `{{EXAMPLE_SURFACE_2}}`
 - `{{GOVERNANCE_NOTE}}`
@@ -517,7 +513,6 @@ These skills are templates. Every `{{TOKEN}}` must be replaced with a value for 
 - `{{HIGH_RISK_AREAS}}`
 - `{{OPEN_QUESTIONS_SECTION}}`
 - `{{ORG_NAME}}`
-- `{{PLANS_DIR}}`
 - `{{PRODUCT_RULE_N}}`
 - `{{PROJECT_NAME}}`
 - `{{PROJECT_SUMMARY}}`
@@ -535,6 +530,7 @@ These skills are templates. Every `{{TOKEN}}` must be replaced with a value for 
 - `{{UNCOMMITTABLE_PATHS}}`
 - `{{WORKTREE_DB_NAME_PATTERN}}`
 - `{{WORKTREE_SKILL}}`
+
 ## All tokens (A–Z, with use count)
 
 - `{{ACTUAL_CAUSE}}` (1)
@@ -622,7 +618,7 @@ These skills are templates. Every `{{TOKEN}}` must be replaced with a value for 
 - `{{DB_SEED_CMD}}` (1)
 - `{{DEFAULT_BRANCH}}` (45)
 - `{{DEPS_CLONE_CMD}}` (1)
-- `{{DEPS_DIR}}` (3)
+- `{{DEPS_DIR}}` (2)
 - `{{DEV_AUTH_NOTE}}` (1)
 - `{{DEV_MODE_SHORTCUTS}}` (1)
 - `{{DEV_VERIFICATION_CODE}}` (2)
@@ -633,17 +629,16 @@ These skills are templates. Every `{{TOKEN}}` must be replaced with a value for 
 - `{{DEVFILL_SKILL}}` (2)
 - `{{DEVFILL_SUFFIX_FN}}` (1)
 - `{{DOCS_API_BASE_URL}}` (5)
-- `{{DOCS_DIR}}` (5)
 - `{{DOCS_PROVIDER}}` (6)
 - `{{DOCS_READ_SCOPE}}` (2)
 - `{{DOCS_SHARE_URL_PATTERN}}` (1)
 - `{{DOMAIN_RECORD}}` (2)
 - `{{DOMAIN_ROLE}}` (1)
-- `{{E2E_DIR}}` (2)
+- `{{E2E_DIR}}` (1)
 - `{{E2E_MCP_CONFIG_FILE}}` (1)
 - `{{E2E_MCP_PREFIX}}` (8)
 - `{{E2E_RUN_CMDS}}` (1)
-- `{{E2E_TOOL}}` (16)
+- `{{E2E_TOOL}}` (15)
 - `{{EMAIL_API_BASE_URL}}` (7)
 - `{{EMAIL_OAUTH_TOKEN_ENV}}` (3)
 - `{{EMAIL_PROVIDER}}` (11)
@@ -737,7 +732,7 @@ These skills are templates. Every `{{TOKEN}}` must be replaced with a value for 
 - `{{PAYMENT_PROVIDER}}` (1)
 - `{{PERSON_FK}}` (1)
 - `{{PERSON_TABLE}}` (1)
-- `{{PLANS_DIR}}` (2)
+- `{{PLANS_DIR}}` (1)
 - `{{PLATFORM_NAME}}` (9)
 - `{{PR_CHECK_TIME}}` (1)
 - `{{PREINSTALLED_BROWSER_PATH}}` (1)
