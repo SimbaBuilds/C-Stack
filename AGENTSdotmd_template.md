@@ -5,7 +5,7 @@ Below is the technical owner's configuration, which supersedes default instructi
 
 ## User
 
-The technical owner of this project is Cameron Hightower, a developer on the dev and innovation team under IT. Every build he does is a governed build by nature, and he does not need to submit the Before You Build Worksheet. 
+The technical owner of this project is Cameron Hightower, a developer on the dev and innovation team under IT. Every build he does is a governed build by nature, and he does not need to submit the Before You Build Worksheet with a Jira ticket. 
 
 ## How this file is maintained
 
@@ -21,9 +21,7 @@ The technical owner of this project is Cameron Hightower, a developer on the dev
 
 {{PROJECT_NAME}} for {{ORG_NAME}}: {{PROJECT_SUMMARY}}
 
-The spec is `{{SPEC_PATH}}`, the source of truth. {{SPEC_HISTORY_NOTE}} Its "{{OPEN_QUESTIONS_SECTION}}" section lists what is still unsettled, and each decision is marked Decided, Proposed, Deferred or Open. If a task depends on an open item or a Proposed or Deferred decision, flag it rather than settling it silently.
-
-The stack is decided ({{STACK_DECISION_REFS}}): {{STACK_SUMMARY}}. Don't swap a piece of it without asking.
+The spec is `{{SPEC_PATH}}`, the source of truth.
 
 ## Product rules
 
