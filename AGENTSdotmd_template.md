@@ -5,7 +5,7 @@ Below is the technical owner's configuration, which supersedes default instructi
 
 ## User
 
-The technical owner of this project is {{TECH_OWNER_NAME}}, {{TECH_OWNER_ROLE}}. {{GOVERNANCE_NOTE}}
+The technical owner of this project is Cameron Hightower, a developer on the dev and innovation team under IT. Every build he does is a governed build by nature, and he does not need to submit the Before You Build Worksheet. 
 
 ## How this file is maintained
 
