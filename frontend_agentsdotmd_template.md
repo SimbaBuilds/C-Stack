@@ -1,0 +1,1 @@
+Use of effects: before reaching for an effect, prefer deriving during render or reset in the event handler; no exhaustive-deps disables without a one-line reason.
