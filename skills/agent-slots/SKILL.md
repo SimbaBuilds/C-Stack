@@ -69,6 +69,8 @@ Reusing an existing worktree ignores `SLOT_BASE`; that branch is already checked
 **Never pipe `up` or `attach`** (`| tail`, `| grep`). They launch servers that outlive the
 command and hold the pipe open, so the reader blocks forever and it looks like a hang — the
 servers are actually already up. Redirect to a file and `cat` it.
+Make the script enforce this: `up`/`attach` exit with the redirect hint when stdout is a pipe
+(`[[ -p /dev/stdout ]]`), since a warning in docs gets skipped when an agent runs the script directly.
 
 ## Prefer `attach` when the worktree already exists
 

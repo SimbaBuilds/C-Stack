@@ -1,11 +1,16 @@
 ---
 name: team-pr-review
-description: For when Cameron is working on a DSI project - his employer as of November 2026. The team's required process for shipping any code change — draft PR on a branch, verify, run one local code review, triage findings by severity and likelihood, fix the medium/high likely issues, push, then mark the PR ready for review. Use whenever you are making a change in a repo where this team process applies, before opening, updating, or marking a PR ready.
+description: For any DSI project (Cameron's employer as of November 2026). The team's required process for shipping any code change — draft PR on a branch, verify, run one local code review, triage findings by severity and likelihood, fix the medium/high likely issues, push, then mark the PR ready for review. Use whenever you are making a change in a repo where this team process applies, before opening, updating, or marking a PR ready. Only necessary post-production; pre-production work can go straight to merge after verification and green CI.
 ---
 
 # Team PR review process
 
 Every change follows these steps in order. Don't skip the self-review or mark the PR ready early.
+
+**Exception: pre-production apps.** The process doesn't apply to an app that isn't in production yet:
+its PRs merge after the repo's normal verification and green CI, without the draft, self-review and
+triage steps. The repo's AGENTS.md or this skill's copy records which apps are pre-production; the
+process applies once the app goes live, and the owner says when.
 
 1. **Branch and draft PR.** Create a branch, make the change, run your normal verification
    protocol (tests, build, manual checks from the repo's AGENTS.md / testing skill), push, and
