@@ -9,6 +9,15 @@ Ensure agents.md auto loads (agents.md will not autoload if claude.md is present
 "options": { "instructionFiles": "claude-md-and-agents-md" }
 ```
 
+Claude Code config:
+auto-compact off - never compact or /clear without first branching
+idle-compaction off
+configure status line to show session context - output quality falls off. around 400k tokens
+
+
+Commands:
+- always /rename for easy reaccess
+
 Initial repo setup:
 - configure above
 - move AGENTSdotmd_template.md to AGENTS.md
