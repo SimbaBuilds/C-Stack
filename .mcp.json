@@ -1,0 +1,122 @@
+{
+  "mcpServers": {
+    "playwright": {
+      "command": "npx",
+      "args": [
+        "@playwright/mcp@0.0.85",
+        "--browser",
+        "chromium",
+        "--headless",
+        "--isolated"
+      ],
+      "env": {
+        "NODE_OPTIONS": "--use-system-ca"
+      }
+    },
+    "playwright-slot-1": {
+      "command": "npx",
+      "args": [
+        "@playwright/mcp@0.0.85",
+        "--browser",
+        "chromium",
+        "--headless",
+        "--isolated"
+      ],
+      "env": {
+        "NODE_OPTIONS": "--use-system-ca"
+      }
+    },
+    "playwright-slot-2": {
+      "command": "npx",
+      "args": [
+        "@playwright/mcp@0.0.85",
+        "--browser",
+        "chromium",
+        "--headless",
+        "--isolated"
+      ],
+      "env": {
+        "NODE_OPTIONS": "--use-system-ca"
+      }
+    },
+    "playwright-slot-3": {
+      "command": "npx",
+      "args": [
+        "@playwright/mcp@0.0.85",
+        "--browser",
+        "chromium",
+        "--headless",
+        "--isolated"
+      ],
+      "env": {
+        "NODE_OPTIONS": "--use-system-ca"
+      }
+    },
+    "playwright-slot-4": {
+      "command": "npx",
+      "args": [
+        "@playwright/mcp@0.0.85",
+        "--browser",
+        "chromium",
+        "--headless",
+        "--isolated"
+      ],
+      "env": {
+        "NODE_OPTIONS": "--use-system-ca"
+      }
+    },
+    "playwright-slot-5": {
+      "command": "npx",
+      "args": [
+        "@playwright/mcp@0.0.85",
+        "--browser",
+        "chromium",
+        "--headless",
+        "--isolated"
+      ],
+      "env": {
+        "NODE_OPTIONS": "--use-system-ca"
+      }
+    },
+    "playwright-slot-6": {
+      "command": "npx",
+      "args": [
+        "@playwright/mcp@0.0.85",
+        "--browser",
+        "chromium",
+        "--headless",
+        "--isolated"
+      ],
+      "env": {
+        "NODE_OPTIONS": "--use-system-ca"
+      }
+    },
+    "playwright-slot-7": {
+      "command": "npx",
+      "args": ["@playwright/mcp@0.0.85", "--browser", "webkit", "--headless", "--isolated"],
+      "env": {
+        "NODE_OPTIONS": "--use-system-ca"
+      }
+    },
+    "playwright-chromium-headless": {
+      "command": "npx",
+      "args": [
+        "@playwright/mcp@0.0.85",
+        "--browser",
+        "chromium",
+        "--headless",
+        "--isolated"
+      ],
+      "env": {
+        "NODE_OPTIONS": "--use-system-ca"
+      }
+    },
+    "playwright-headed": {
+      "command": "npx",
+      "args": ["@playwright/mcp@0.0.85", "--browser", "chromium", "--isolated"],
+      "env": {
+        "NODE_OPTIONS": "--use-system-ca"
+      }
+    }
+  }
+}
