@@ -345,6 +345,35 @@ These skills are templates. Every `{{TOKEN}}` must be replaced with a value for 
 - `{{SENSITIVE_DATA_CLASS}}`
 - `{{TOKENS}}`
 
+### prod-log-read/
+
+- `{{BACKEND_HOST_API_KEY_ENV}}`
+- `{{BACKEND_HOST}}`
+- `{{BACKEND_LOGS_API}}`
+- `{{BACKEND_LOG_RETENTION}}`
+- `{{EXAMPLE_ENDPOINT}}`
+- `{{EXAMPLE_END_ISO}}`
+- `{{EXAMPLE_START_ISO}}`
+- `{{FRONTEND_HOST_TOKEN_ENV}}`
+- `{{FRONTEND_HOST}}`
+- `{{FRONTEND_LOG_READ_CMD}}`
+- `{{FRONTEND_LOG_RETENTION}}`
+- `{{LOG_API_QUERY_PARAMS}}`
+- `{{LOG_PLATFORM_QUERY_CMD}}`
+- `{{LOG_PLATFORM_RETENTION}}`
+- `{{LOG_PLATFORM_TOKEN_ENV}}`
+- `{{LOG_PLATFORM}}`
+- `{{LOG_TIMEZONE}}`
+- `{{PLATFORM_NAME}}`
+- `{{PROD_BACKEND_SERVICE_ID}}`
+- `{{PROD_LOG_READ_CMD}}`
+- `{{REMOTE_SESSION_ENV_VAR}}`
+- `{{REQUEST_ID_FIELD}}`
+- `{{SENSITIVE_DATA_CLASS}}`
+- `{{STACK_GOTCHA}}`
+- `{{TECH_OWNER_NAME}}`
+- `{{TOKENS}}`
+
 ### prod-migrations/
 
 - `{{ALLOW_REPLAY_FLAG}}`
@@ -560,9 +589,11 @@ These skills are templates. Every `{{TOKEN}}` must be replaced with a value for 
 - `{{BACKEND_DIR}}` (3)
 - `{{BACKEND_FRAMEWORK}}` (7)
 - `{{BACKEND_HEALTH_ENDPOINT}}` (1)
-- `{{BACKEND_HOST_API_KEY_ENV}}` (2)
+- `{{BACKEND_HOST_API_KEY_ENV}}` (4)
 - `{{BACKEND_HOST_DEPLOYS_API}}` (1)
-- `{{BACKEND_HOST}}` (8)
+- `{{BACKEND_HOST}}` (10)
+- `{{BACKEND_LOGS_API}}` (1)
+- `{{BACKEND_LOG_RETENTION}}` (1)
 - `{{BACKEND_PORT}}` (8)
 - `{{BACKEND_START_CMD}}` (2)
 - `{{BASELINE_VERSION}}` (1)
@@ -650,6 +681,9 @@ These skills are templates. Every `{{TOKEN}}` must be replaced with a value for 
 - `{{EVIDENCE_2}}` (1)
 - `{{EVIDENCE_QUERY_NOTES}}` (1)
 - `{{EVIDENCE_SOURCE}}` (1)
+- `{{EXAMPLE_ENDPOINT}}` (1)
+- `{{EXAMPLE_END_ISO}}` (1)
+- `{{EXAMPLE_START_ISO}}` (1)
 - `{{EXAMPLE_SURFACE_1}}` (1)
 - `{{EXAMPLE_SURFACE_2}}` (1)
 - `{{EXAMPLE_TABLE}}` (2)
@@ -664,8 +698,10 @@ These skills are templates. Every `{{TOKEN}}` must be replaced with a value for 
 - `{{FRONTEND_ENV_FILE}}` (2)
 - `{{FRONTEND_FRAMEWORK}}` (3)
 - `{{FRONTEND_HOST_TEAM_ID_ENV}}` (1)
-- `{{FRONTEND_HOST_TOKEN_ENV}}` (1)
-- `{{FRONTEND_HOST}}` (9)
+- `{{FRONTEND_HOST_TOKEN_ENV}}` (2)
+- `{{FRONTEND_HOST}}` (11)
+- `{{FRONTEND_LOG_READ_CMD}}` (1)
+- `{{FRONTEND_LOG_RETENTION}}` (1)
 - `{{FRONTEND_PORTS}}` (4)
 - `{{FRONTEND_START_CMD}}` (2)
 - `{{FULLY_REVOKED_TABLES}}` (1)
@@ -699,6 +735,12 @@ These skills are templates. Every `{{TOKEN}}` must be replaced with a value for 
 - `{{LOCAL_FRONTEND_URL_APP_2}}` (1)
 - `{{LOCAL_FRONTEND_URL_APP_N}}` (2)
 - `{{LOCAL_MIGRATION_LIST_CMD}}` (1)
+- `{{LOG_API_QUERY_PARAMS}}` (1)
+- `{{LOG_PLATFORM}}` (2)
+- `{{LOG_PLATFORM_QUERY_CMD}}` (1)
+- `{{LOG_PLATFORM_RETENTION}}` (1)
+- `{{LOG_PLATFORM_TOKEN_ENV}}` (1)
+- `{{LOG_TIMEZONE}}` (1)
 - `{{METHOD}}` (1)
 - `{{MIGRATE_PROD_CMD}}` (18)
 - `{{MIGRATE_UNMERGED_OVERRIDE}}` (1)
@@ -733,14 +775,15 @@ These skills are templates. Every `{{TOKEN}}` must be replaced with a value for 
 - `{{PERSON_FK}}` (1)
 - `{{PERSON_TABLE}}` (1)
 - `{{PLANS_DIR}}` (1)
-- `{{PLATFORM_NAME}}` (9)
+- `{{PLATFORM_NAME}}` (10)
 - `{{PR_CHECK_TIME}}` (1)
 - `{{PREINSTALLED_BROWSER_PATH}}` (1)
 - `{{PREVIEW_REDIRECT_PATTERN}}` (1)
 - `{{PRIMARY_EMAIL_ALIAS}}` (2)
-- `{{PROD_BACKEND_SERVICE_ID}}` (1)
+- `{{PROD_BACKEND_SERVICE_ID}}` (2)
 - `{{PROD_DB_TRANSPORT}}` (2)
 - `{{PROD_DUMP_CMD}}` (1)
+- `{{PROD_LOG_READ_CMD}}` (4)
 - `{{PROD_READ_CMD}}` (6)
 - `{{PROD_READ_DOC_PATH}}` (3)
 - `{{PROD_READ_ENDPOINT}}` (3)
@@ -774,13 +817,14 @@ These skills are templates. Every `{{TOKEN}}` must be replaced with a value for 
 - `{{REMOTE_DATA_DUMP_CMD}}` (1)
 - `{{REMOTE_E2E_MCP}}` (1)
 - `{{REMOTE_SCHEMA_DUMP_CMD}}` (1)
-- `{{REMOTE_SESSION_ENV_VAR}}` (2)
+- `{{REMOTE_SESSION_ENV_VAR}}` (3)
 - `{{REPLAY_GUARD_SCRIPT}}` (1)
 - `{{REPO_NAME}}` (4)
 - `{{REPORT_CHANNEL}}` (1)
 - `{{REPORT_QUOTE}}` (1)
 - `{{REPORT_SUMMARY}}` (1)
 - `{{REPORTER_ROLE}}` (1)
+- `{{REQUEST_ID_FIELD}}` (2)
 - `{{RETIRED_EMAIL_ALIAS}}` (2)
 - `{{ROLE_LIST}}` (1)
 - `{{ROW_CAP_DOC}}` (1)
@@ -791,7 +835,7 @@ These skills are templates. Every `{{TOKEN}}` must be replaced with a value for 
 - `{{SCHEMA_LOOKUP_CMD}}` (1)
 - `{{SCHEMA_RELOAD_STEP}}` (1)
 - `{{SECRET_MANAGER}}` (7)
-- `{{SENSITIVE_DATA_CLASS}}` (5)
+- `{{SENSITIVE_DATA_CLASS}}` (6)
 - `{{SERVICE_DB_ROLE}}` (1)
 - `{{SESSION_START_DIR}}` (1)
 - `{{SHIP_NOTICE_CC}}` (2)
@@ -813,7 +857,7 @@ These skills are templates. Every `{{TOKEN}}` must be replaced with a value for 
 - `{{SPEC_PATH}}` (1)
 - `{{SPREADSHEET_API_BASE_URL}}` (3)
 - `{{STACK_DECISION_REFS}}` (1)
-- `{{STACK_GOTCHA}}` (5)
+- `{{STACK_GOTCHA}}` (6)
 - `{{STACK_SUMMARY}}` (1)
 - `{{STAGING_ADMIN_EMAIL}}` (1)
 - `{{STAGING_AUTH_TOKEN_URL}}` (1)
@@ -841,14 +885,14 @@ These skills are templates. Every `{{TOKEN}}` must be replaced with a value for 
 - `{{SUBAGENT_CONTEXT_BUDGET}}` (1)
 - `{{TECH_OWNER_EMAIL_PATTERN}}` (1)
 - `{{TECH_OWNER_EMAIL}}` (7)
-- `{{TECH_OWNER_NAME}}` (21)
+- `{{TECH_OWNER_NAME}}` (22)
 - `{{TECH_OWNER_ROLE}}` (1)
 - `{{TEMP_DOCS_DIR}}` (1)
 - `{{TEST_ADMIN_EMAIL}}` (4)
 - `{{TEST_PASSWORD_ENV_VAR}}` (9)
 - `{{TEST_ROLE_N}}` (1)
 - `{{TEST_USER_EMAIL}}` (2)
-- `{{TOKENS}}` (17)
+- `{{TOKENS}}` (18)
 - `{{TRANSCRIPT_PROJECT_DIR}}` (3)
 - `{{UNCOMMITTABLE_PATHS}}` (1)
 - `{{UNSLOTTED_BACKEND_PORT}}` (2)
