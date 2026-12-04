@@ -459,6 +459,29 @@ These skills are templates. Every `{{TOKEN}}` must be replaced with a value for 
 - `{{STAGING_URL_GOTCHA}}`
 - `{{TOKENS}}`
 
+### telemetry/
+
+- `{{ALERT_CHANNEL}}`
+- `{{ALERT_INBOX}}`
+- `{{ALERT_PROVIDER}}`
+- `{{ALERT_RECIPIENT_ENV}}`
+- `{{BACKEND_HOST}}`
+- `{{CLIENT_ERROR_PIPE}}`
+- `{{CLIENT_ERROR_TABLE}}`
+- `{{DEFAULT_BRANCH}}`
+- `{{DEPLOY_STATUS_CMD}}`
+- `{{DEV_MODE_FLAG}}`
+- `{{PROD_BACKEND_SERVICE_ID}}`
+- `{{PROD_LOG_READ_CMD}}`
+- `{{PROD_READ_CMD}}`
+- `{{SERVER_ERROR_PIPE}}`
+- `{{SERVER_ERROR_TABLE}}`
+- `{{STACK_GOTCHA}}`
+- `{{TECH_OWNER_NAME}}`
+- `{{TOKENS}}`
+- `{{TRIAGE_COMMIT_PREFIX}}`
+- `{{TRIAGE_ROUTINE_MODULE}}`
+
 ### testing/
 
 - `{{ADMIN_SEED_SCRIPT}}`
@@ -567,6 +590,10 @@ These skills are templates. Every `{{TOKEN}}` must be replaced with a value for 
 - `{{AGENT_SLOT_SCRIPT}}` (1)
 - `{{AI_ASSISTANT_EMAIL}}` (9)
 - `{{AI_ASSISTANT_NAME}}` (14)
+- `{{ALERT_CHANNEL}}` (1)
+- `{{ALERT_INBOX}}` (1)
+- `{{ALERT_PROVIDER}}` (1)
+- `{{ALERT_RECIPIENT_ENV}}` (1)
 - `{{ALLOW_BASELINE_FLAG}}` (1)
 - `{{ALLOW_REPLAY_FLAG}}` (1)
 - `{{ALLOW_UNMERGED_FLAG}}` (1)
@@ -591,7 +618,7 @@ These skills are templates. Every `{{TOKEN}}` must be replaced with a value for 
 - `{{BACKEND_HEALTH_ENDPOINT}}` (1)
 - `{{BACKEND_HOST_API_KEY_ENV}}` (4)
 - `{{BACKEND_HOST_DEPLOYS_API}}` (1)
-- `{{BACKEND_HOST}}` (10)
+- `{{BACKEND_HOST}}` (12)
 - `{{BACKEND_LOGS_API}}` (1)
 - `{{BACKEND_LOG_RETENTION}}` (1)
 - `{{BACKEND_PORT}}` (8)
@@ -616,6 +643,8 @@ These skills are templates. Every `{{TOKEN}}` must be replaced with a value for 
 - `{{CI_GOTCHAS_WORKFLOW}}` (1)
 - `{{CI_PROVIDER}}` (2)
 - `{{CI_STATUS_NOTE}}` (1)
+- `{{CLIENT_ERROR_PIPE}}` (1)
+- `{{CLIENT_ERROR_TABLE}}` (2)
 - `{{CLOUD_PROVIDER}}` (3)
 - `{{CODE_HOST}}` (1)
 - `{{CONTACT_1_EMAIL}}` (1)
@@ -647,10 +676,12 @@ These skills are templates. Every `{{TOKEN}}` must be replaced with a value for 
 - `{{DB_QUERY_CMD}}` (1)
 - `{{DB_SCHEMA_DOC}}` (1)
 - `{{DB_SEED_CMD}}` (1)
-- `{{DEFAULT_BRANCH}}` (45)
+- `{{DEFAULT_BRANCH}}` (47)
+- `{{DEPLOY_STATUS_CMD}}` (1)
 - `{{DEPS_CLONE_CMD}}` (1)
 - `{{DEPS_DIR}}` (2)
 - `{{DEV_AUTH_NOTE}}` (1)
+- `{{DEV_MODE_FLAG}}` (1)
 - `{{DEV_MODE_SHORTCUTS}}` (1)
 - `{{DEV_VERIFICATION_CODE}}` (2)
 - `{{DEVFILL_ENV_FLAG}}` (1)
@@ -780,11 +811,11 @@ These skills are templates. Every `{{TOKEN}}` must be replaced with a value for 
 - `{{PREINSTALLED_BROWSER_PATH}}` (1)
 - `{{PREVIEW_REDIRECT_PATTERN}}` (1)
 - `{{PRIMARY_EMAIL_ALIAS}}` (2)
-- `{{PROD_BACKEND_SERVICE_ID}}` (2)
+- `{{PROD_BACKEND_SERVICE_ID}}` (3)
 - `{{PROD_DB_TRANSPORT}}` (2)
 - `{{PROD_DUMP_CMD}}` (1)
-- `{{PROD_LOG_READ_CMD}}` (4)
-- `{{PROD_READ_CMD}}` (6)
+- `{{PROD_LOG_READ_CMD}}` (5)
+- `{{PROD_READ_CMD}}` (7)
 - `{{PROD_READ_DOC_PATH}}` (3)
 - `{{PROD_READ_ENDPOINT}}` (3)
 - `{{PROD_READ_MAX_ROWS}}` (1)
@@ -836,6 +867,8 @@ These skills are templates. Every `{{TOKEN}}` must be replaced with a value for 
 - `{{SCHEMA_RELOAD_STEP}}` (1)
 - `{{SECRET_MANAGER}}` (7)
 - `{{SENSITIVE_DATA_CLASS}}` (6)
+- `{{SERVER_ERROR_PIPE}}` (1)
+- `{{SERVER_ERROR_TABLE}}` (3)
 - `{{SERVICE_DB_ROLE}}` (1)
 - `{{SESSION_START_DIR}}` (1)
 - `{{SHIP_NOTICE_CC}}` (2)
@@ -857,7 +890,7 @@ These skills are templates. Every `{{TOKEN}}` must be replaced with a value for 
 - `{{SPEC_PATH}}` (1)
 - `{{SPREADSHEET_API_BASE_URL}}` (3)
 - `{{STACK_DECISION_REFS}}` (1)
-- `{{STACK_GOTCHA}}` (6)
+- `{{STACK_GOTCHA}}` (7)
 - `{{STACK_SUMMARY}}` (1)
 - `{{STAGING_ADMIN_EMAIL}}` (1)
 - `{{STAGING_AUTH_TOKEN_URL}}` (1)
@@ -885,15 +918,17 @@ These skills are templates. Every `{{TOKEN}}` must be replaced with a value for 
 - `{{SUBAGENT_CONTEXT_BUDGET}}` (1)
 - `{{TECH_OWNER_EMAIL_PATTERN}}` (1)
 - `{{TECH_OWNER_EMAIL}}` (7)
-- `{{TECH_OWNER_NAME}}` (22)
+- `{{TECH_OWNER_NAME}}` (23)
 - `{{TECH_OWNER_ROLE}}` (1)
 - `{{TEMP_DOCS_DIR}}` (1)
 - `{{TEST_ADMIN_EMAIL}}` (4)
 - `{{TEST_PASSWORD_ENV_VAR}}` (9)
 - `{{TEST_ROLE_N}}` (1)
 - `{{TEST_USER_EMAIL}}` (2)
-- `{{TOKENS}}` (18)
+- `{{TOKENS}}` (19)
 - `{{TRANSCRIPT_PROJECT_DIR}}` (3)
+- `{{TRIAGE_COMMIT_PREFIX}}` (2)
+- `{{TRIAGE_ROUTINE_MODULE}}` (1)
 - `{{UNCOMMITTABLE_PATHS}}` (1)
 - `{{UNSLOTTED_BACKEND_PORT}}` (2)
 - `{{UNSLOTTED_FRONTEND_PORT}}` (2)
